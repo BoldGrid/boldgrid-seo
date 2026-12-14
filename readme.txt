@@ -4,13 +4,15 @@ Tags: seo, search engine optimization, content analysis, readability, boldgrid
 Requires at least: 4.4
 Tested up to: 7.1
 Requires PHP: 5.3
-Stable tag: 1.6.17
+Stable tag: 1.6.18
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Easy SEO helps you easily create keyword rich content and rank higher in the search engines.
+No longer receiving updates, security patches, or new development. Support for active customers remains through Friday, February 12, 2027.
 
 == Description ==
+BoldGrid Easy SEO will no longer receive updates, security patches, or new development. Existing settings may continue to function, but compatibility with newer versions of WordPress may degrade over time. Support for active customers remains available through Friday, February 12, 2027. On that date, this product and related services will be shut down, and product support will end.
+
 
 = Automatically Optimize Your SEO with BoldGrid Easy SEO and Rank Higher in the Search Engines =
 BoldGrid Easy SEO will help you create better content and rank higher in the search engines. It analyzes your page content in real-time and makes recommendations that will help you maintain best SEO practices. Simply set a target keyword or phrase and the BoldGrid Easy SEO dashboard will automatically give you easy-to-follow suggestions on improving your on-page SEO. Regardless of your SEO skill level or knowledge, BoldGrid Easy SEO provides simple, yet powerful tools for website search engine optimization. Get automatic assistance with:
@@ -76,7 +78,15 @@ The BoldGrid Easy SEO plugin is open source software. Join in on our [GitHub rep
 2. Page titles and descriptions.
 3. Search Visibility.
 
+== Upgrade Notice ==
+
+= 1.6.18 =
+This is the final release. This plugin will no longer receive updates, security patches, or new development. Compatibility with newer versions of WordPress may degrade. Support for active customers remains available through Friday, February 12, 2027. On that date, product support will end.
+
 == Changelog ==
+
+= 1.6.18 =
+* Notice: Added a dismissible admin notice that development and support for this product are ending.
 
 = 1.16.17 =
 
