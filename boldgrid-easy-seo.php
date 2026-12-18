@@ -14,7 +14,7 @@
  * Plugin Name: BoldGrid Easy SEO
  * Plugin URI: https://www.boldgrid.com/boldgrid-seo/
  * Description: Easily manage your website's search engine optimization with Easy SEO by BoldGrid!
- * Version: 1.6.17
+ * Version: 1.6.18
  * Author: BoldGrid <support@boldgrid.com>
  * Author URI: https://www.boldgrid.com/
  * License: GPL-2.0+
@@ -47,6 +47,12 @@
 // If this file is called directly, abort.
 if ( ! defined( 'WPINC' ) ) {
 	die();
+}
+
+
+if ( ! defined( 'BOLDGRID_SEO_EOL_NOTICE' ) ) {
+	define( 'BOLDGRID_SEO_EOL_NOTICE', true );
+	require_once dirname( __FILE__ ) . '/includes/class-boldgrid-seo-eol-notice.php';
 }
 
 // Include the autoloader.
