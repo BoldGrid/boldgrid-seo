@@ -2,11 +2,6 @@
 # yarn lockfile v1
 
 
-"@boldgrid/wordpress-tag-sync@^1.1.2":
-  version "1.3.1"
-  resolved "https://registry.yarnpkg.com/@boldgrid/wordpress-tag-sync/-/wordpress-tag-sync-1.3.1.tgz#1d14fa707d10c9cc8f9d9ea9fd99f8e33c583bf0"
-  integrity sha512-+TZqDmkkVQKbcvfR44Lin8LvzYygN2M4Q26/F9YCuewSRKP1jkKJN/9fgJuzkw3e9QuO6pBLk3TR1WKow/L8Hw==
-
 abbrev@1:
   version "1.1.1"
   resolved "https://registry.yarnpkg.com/abbrev/-/abbrev-1.1.1.tgz#f8f2c887ad10bf67f634f005b6987fed3179aac8"
