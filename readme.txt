@@ -3,7 +3,7 @@ Contributors: boldgrid, timph, rramo012, imh_brad, joemoto, jamesros161
 Tags: seo, search engine optimization, content analysis, readability, boldgrid
 Requires at least: 4.4
 Tested up to: 7.2
-Requires PHP: 5.3
+Requires PHP: 7.4
 Stable tag: 1.6.18
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -60,7 +60,7 @@ The BoldGrid Easy SEO plugin is open source software. Join in on our [GitHub rep
 
 = Minimum Requirements =
 
-* PHP version 5.3 or greater
+* PHP version 7.4 or greater
 * WordPress 4.4 or greater
 
 = From within WordPress =

@@ -15,6 +15,7 @@
  * Plugin URI: https://www.boldgrid.com/boldgrid-seo/
  * Description: Easily manage your website's search engine optimization with Easy SEO by BoldGrid!
  * Version: 1.6.18
+ * Requires PHP: 7.4
  * Author: BoldGrid <support@boldgrid.com>
  * Author URI: https://www.boldgrid.com/
  * License: GPL-2.0+
@@ -67,15 +68,15 @@ defined( 'BOLDGRID_SEO_PATH' ) || define( 'BOLDGRID_SEO_PATH', dirname( __FILE__
 /**
  * Check Versions.
  *
- * This will check to make sure the user has PHP 5.3 or higher, and will also
+ * This will check to make sure the user has PHP 7.4 or higher, and will also
  * check to make sure they are using WordPress 4.0 or higher.
  *
- * @var $boldgrid_seo_php_version This checks that PHP is 5.3.0 or higher.
+ * @var $boldgrid_seo_php_version This checks that PHP is 7.4.0 or higher.
  * @var $boldgrid_seo_wp_version This checks that WordPress is 4.0 or higher.
  *
  * @since 1.0.0
  */
-$easy_seo_php_version = version_compare( phpversion(), '5.3.0', '>=' );
+$easy_seo_php_version = version_compare( phpversion(), '7.4.0', '>=' );
 $easy_seo_wp_version  = version_compare( get_bloginfo( 'version' ), '4.0', '>=' );
 
 if ( ! $easy_seo_php_version || ! $easy_seo_wp_version ) :
@@ -84,14 +85,14 @@ if ( ! $easy_seo_php_version || ! $easy_seo_wp_version ) :
 	 */
 	function easy_seo_php_error() {
 		printf( '<div class="error"><p>%s</p></div>',
-			esc_html__( 'Easy SEO Error: Easy SEO Supports WordPress version 4.0+, and PHP version 5.3+', 'bgseo' )
+			esc_html__( 'Easy SEO Error: Easy SEO Supports WordPress version 4.0+, and PHP version 7.4+', 'bgseo' )
 		);
 		deactivate_plugins( plugin_basename( __FILE__ ) );
 	}
 
 	if ( defined( 'WP_CLI' ) ) :
 		deactivate_plugins( plugin_basename( __FILE__ ) );
-		WP_CLI::warning( __( 'Easy SEO Error: You must have PHP 5.3 or higher and WordPress 4.0 or higher to use this plugin.', 'bgseo' ) );
+		WP_CLI::warning( __( 'Easy SEO Error: You must have PHP 7.4 or higher and WordPress 4.0 or higher to use this plugin.', 'bgseo' ) );
 	else :
 		add_action( 'admin_notices', 'easy_seo_php_error' );
 	endif;
