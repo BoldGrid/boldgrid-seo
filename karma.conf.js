@@ -1,3 +1,6 @@
+// PhantomJS cannot read the OpenSSL 3 system configuration, so point it at an empty one.
+process.env.OPENSSL_CONF = process.env.OPENSSL_CONF || '/dev/null';
+
 module.exports = function( config ) {
 	config.set({
 		frameworks: ['jasmine'],
@@ -7,8 +10,8 @@ module.exports = function( config ) {
 		// Which plugins to enable.
 		reporters: ['spec', 'coverage'],
 		files: [
-			'https://code.jquery.com/jquery-1.12.4.min.js',
-			'https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.8.3/underscore-min.js',
+			'node_modules/jquery/dist/jquery.min.js',
+			'node_modules/underscore/underscore-min.js',
 			'tests/test-helpers.js',
 			'assets/js/bgseo/boldgrid-seo-util.js',
 			'assets/js/bgseo/boldgrid-seo-title.js',
