@@ -94,7 +94,8 @@ gulp.task('readme', function() {
 		.pipe(gulp.dest(config.dist));
 });
 
-// Copy Butterbean dep.
+// Copy Butterbean dep. Not part of the default build: the committed copy in includes/lib carries
+// local PHP 8.2 and escaping fixes that this task overwrites. Run it by hand to import upstream.
 gulp.task('copyButterbean', function() {
 	return gulp
 		.src(['!node_modules/butterbean/.git', 'node_modules/butterbean/**/*'])
@@ -122,7 +123,7 @@ gulp.task('jsTest', function(done) {
 // Build.
 gulp.task('default', function(cb) {
 	sequence(
-		['jsTest', 'translate', 'js', 'css', 'readme', 'copyButterbean', 'copyTextStatistics'],
+		['jsTest', 'translate', 'js', 'css', 'readme', 'copyTextStatistics'],
 		cb
 	);
 });
