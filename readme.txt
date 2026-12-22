@@ -86,9 +86,16 @@ This is the final release. This plugin will no longer receive updates, security 
 == Changelog ==
 
 = 1.6.18 =
-* Notice: Added a dismissible admin notice that development and support for this product are ending.
 
-= 1.16.17 =
+Release Date: December 22, 2026
+
+* Notice: Added a dismissible admin notice that development and support for this product are ending.
+* Update: The minimum supported PHP version is now 7.4.
+* Update: Tested up to WordPress 7.2.
+* Update: The bundled ButterBean library now includes PHP 8.2 compatibility and output escaping fixes.
+* Update: Updated the build dependencies and moved builds and releases to GitHub Actions.
+
+= 1.6.17 =
 
 Release Date: April 14, 2025
 
