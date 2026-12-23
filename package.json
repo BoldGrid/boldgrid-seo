@@ -1,6 +1,6 @@
 {
   "name": "easy-seo",
-  "version": "1.6.18",
+  "version": "1.6.19",
   "description": "Easy SEO provides website search engine optimization.",
   "main": "gulpfile.js",
   "engines": {

@@ -4,7 +4,7 @@ Tags: seo, search engine optimization, content analysis, readability, boldgrid
 Requires at least: 4.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.6.18
+Stable tag: 1.6.19
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -80,10 +80,16 @@ The BoldGrid Easy SEO plugin is open source software. Join in on our [GitHub rep
 
 == Upgrade Notice ==
 
-= 1.6.18 =
+= 1.6.19 =
 This is the final release. This plugin will no longer receive updates, security patches, or new development. Compatibility with newer versions of WordPress may degrade. Support for active customers remains available through Friday, February 12, 2027. On that date, product support will end.
 
 == Changelog ==
+
+= 1.6.19 =
+
+Release Date: December 22, 2026
+
+* Bug Fix: The admin notice that development and support for this product are ending did not display, and now does.
 
 = 1.6.18 =
 
